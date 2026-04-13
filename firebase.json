@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "medimeet-1befe",
+          "appId": "1:48777575321:android:1204621b14d3694dfdf108",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "medimeet-1befe",
+          "configurations": {
+            "android": "1:48777575321:android:1204621b14d3694dfdf108",
+            "ios": "1:48777575321:ios:cb1c8bb7e5209362fdf108",
+            "macos": "1:48777575321:ios:cb1c8bb7e5209362fdf108",
+            "web": "1:48777575321:web:5f54068aea03223efdf108",
+            "windows": "1:48777575321:web:0cfdbe4b15b05957fdf108"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
